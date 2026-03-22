@@ -5,6 +5,7 @@ import Home from './pages/Home'
 import Guide from './pages/Guide'
 import SpotDetail from './pages/SpotDetail'
 import Anatomy from './pages/Anatomy'
+import DishDetail from './pages/DishDetail'
 import Chronicles from './pages/Chronicles'
 import ChronicleDetail from './pages/ChronicleDetail'
 
@@ -19,6 +20,7 @@ function App() {
           <Route path="guide" element={<Guide />} />
           <Route path="guide/:slug" element={<SpotDetail />} />
           <Route path="anatomy" element={<Anatomy />} />
+          <Route path="anatomy/:slug" element={<DishDetail />} />
           <Route path="chronicles" element={<Chronicles />} />
           <Route path="chronicles/:slug" element={<ChronicleDetail />} />
         </Route>
