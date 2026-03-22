@@ -1,11 +1,9 @@
 import { Outlet } from 'react-router-dom'
 import Navbar from './Navbar'
-import CustomCursor from '../shared/CustomCursor'
 
 function Layout() {
   return (
-    <div className="min-h-screen flex flex-col bg-light dark:bg-dark custom-cursor">
-      <CustomCursor />
+    <div className="min-h-screen flex flex-col bg-light dark:bg-dark">
       <Navbar />
       <main className="flex-grow">
         <Outlet />

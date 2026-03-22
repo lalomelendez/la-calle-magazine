@@ -25,52 +25,46 @@ function Chronicles() {
           </p>
         </div>
 
-        {/* Chronicles List */}
-        <div className="space-y-16">
+        {/* Chronicles Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {chronicles.map((chronicle, index) => (
             <motion.article
               key={chronicle.id}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="max-w-4xl mx-auto"
+              transition={{ duration: 0.5, delay: index * 0.08 }}
             >
-              <Link to={`/chronicles/${chronicle.slug}`} className="group block">
+              <Link to={`/chronicles/${chronicle.slug}`} className="group flex flex-col h-full">
                 {/* Cover Image */}
-                <div className="relative aspect-[16/9] overflow-hidden mb-6">
+                <div className="relative aspect-[16/10] overflow-hidden mb-4">
                   <OptimizedImage
                     src={chronicle.coverImage}
                     alt={chronicle.title}
-                    className="w-full h-full transition-transform duration-700 group-hover:scale-110"
+                    className="w-full h-full transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                  <div className="absolute bottom-6 left-6 right-6">
-                    <h2 className="font-serif text-2xl md:text-3xl text-white group-hover:text-cempasuchil transition-colors">
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <h2 className="font-serif text-xl text-white group-hover:text-cempasuchil transition-colors leading-tight">
                       {chronicle.title}
                     </h2>
                   </div>
                 </div>
-              </Link>
 
-              {/* Meta */}
-              <div className="flex items-center justify-between text-sm text-zinc-500 dark:text-zinc-400 mb-4">
-                <span>By {chronicle.author}</span>
-                <div className="flex gap-4">
-                  <span>{chronicle.publishDate}</span>
+                {/* Meta */}
+                <div className="flex items-center gap-3 text-xs text-zinc-500 dark:text-zinc-400 mb-2">
+                  <span className="font-medium">{chronicle.author}</span>
+                  <span>·</span>
                   <span>{chronicle.readingTime}</span>
                 </div>
-              </div>
 
-              <p className="text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                {chronicle.subtitle}
-              </p>
+                <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed line-clamp-2 flex-grow">
+                  {chronicle.subtitle}
+                </p>
 
-              <Link
-                to={`/chronicles/${chronicle.slug}`}
-                className="inline-block mt-4 text-macha-red hover:text-cempasuchil transition-colors link-underline"
-              >
-                Read the full story →
+                <span className="mt-3 text-xs text-macha-red hover:text-cempasuchil transition-colors link-underline">
+                  Read story →
+                </span>
               </Link>
             </motion.article>
           ))}
