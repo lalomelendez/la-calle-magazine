@@ -5,7 +5,7 @@ const dishesData = [
     name: 'Torta Ahogada',
     translation: 'The Drowned Sandwich',
     regionOfOrigin: 'Jalisco, Mexico',
-    heroImage: 'https://images.unsplash.com/photo-1615557960914-3bc2dd5e36f5?w=1200',
+    heroImage: 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200',
     youtubeEmbedId: 'J4mB4jZXF5M',
     anatomy: [
       {

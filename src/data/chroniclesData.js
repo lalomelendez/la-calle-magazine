@@ -76,7 +76,7 @@ const chroniclesData = [
       },
       {
         type: 'parallax-image',
-        src: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200',
+        src: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200',
         alt: 'Close up of tacos being assembled at a street stand',
       },
       {
@@ -127,7 +127,7 @@ const chroniclesData = [
     author: 'Carmen Mendoza',
     publishDate: 'February 22, 2026',
     readingTime: '9 min read',
-    coverImage: 'https://images.unsplash.com/photo-1569523867454-e8f72c5fd45c?w=1200',
+    coverImage: 'https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=1200',
     content: [
       {
         type: 'paragraph',
@@ -140,7 +140,7 @@ const chroniclesData = [
       },
       {
         type: 'parallax-image',
-        src: 'https://images.unsplash.com/photo-1515814472071-4d632dbc4f8e?w=1200',
+        src: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=1200',
         alt: 'Agave hearts roasting in underground pits for mezcal production',
       },
       {

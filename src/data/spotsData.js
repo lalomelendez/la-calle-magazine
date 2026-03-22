@@ -40,7 +40,7 @@ const spotsData = [
     neighborhood: 'San Juan de Dios',
     coordinates: { lat: 20.6767, lng: -103.3467 },
     hours: '11:00 AM - 6:00 PM',
-    heroImage: 'https://images.unsplash.com/photo-1615557960914-3bc2dd5e36f5?w=1200',
+    heroImage: 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200',
     chefName: 'El Güero Martínez',
     signatureDish: 'Torta Ahogada de Carnitas',
     theSecret:
@@ -72,7 +72,7 @@ const spotsData = [
     neighborhood: 'Americana',
     coordinates: { lat: 20.6736, lng: -103.3524 },
     hours: '7:00 PM - 2:00 AM',
-    heroImage: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200',
+    heroImage: 'https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=1200',
     chefName: 'El Güero',
     signatureDish: 'Taco de Carne Asada',
     theSecret:
