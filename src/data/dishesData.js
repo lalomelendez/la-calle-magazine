@@ -3,9 +3,10 @@ const dishesData = [
     id: '1',
     slug: 'torta-ahogada',
     name: 'Torta Ahogada',
-    translation: 'Drowned Sandwich',
+    translation: 'The Drowned Sandwich',
     regionOfOrigin: 'Jalisco, Mexico',
     heroImage: 'https://images.unsplash.com/photo-1615557960914-3bc2dd5e36f5?w=1200',
+    youtubeEmbedId: 'J4mB4jZXF5M',
     anatomy: [
       {
         name: 'Birote Salado',
@@ -36,22 +37,22 @@ const dishesData = [
       {
         year: '1920s',
         event:
-          'The torta ahogada originates in the streets of Guadalajara as a working-class meal.',
+          'The torta ahogada originates in the streets of Guadalajara as a working-class meal for port workers and market laborers.',
       },
       {
         year: '1950s',
         event:
-          'Street vendors begin perfecting the signature salsa jitomate, adding charred jalapeños for smoke.',
+          'Street vendors begin perfecting the signature salsa jitomate, adding charred jalapeños for smoke and developing the signature "drowning" technique.',
       },
       {
         year: '1980s',
         event:
-          'The dish gains national recognition as a symbol of Jalisco cuisine, spreading beyond the state.',
+          'The dish gains national recognition as a symbol of Jalisco cuisine, spreading beyond the state and into Mexico City.',
       },
       {
         year: 'Today',
         event:
-          'Remains a beloved street food, with debates raging over whether the birote should be crispy or soft.',
+          'Remains a beloved street food, with debates raging over whether the birote should be crispy or soft, and which vendor makes the definitive version.',
       },
     ],
   },
@@ -62,6 +63,7 @@ const dishesData = [
     translation: 'Shepherd Style',
     regionOfOrigin: 'CDMX, Mexico',
     heroImage: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200',
+    youtubeEmbedId: 'H4e58R5W-qE',
     anatomy: [
       {
         name: 'Tortilla de Maíz',
@@ -103,7 +105,7 @@ const dishesData = [
       {
         year: '1920s',
         event:
-          'The vertical spit (trompo) becomes standard, with pineapple now placed on top to baste the meat.',
+          'The vertical spit (trompo) becomes standard, with pineapple now placed on top to baste the meat as it rotates.',
       },
       {
         year: '1960s',
@@ -113,68 +115,70 @@ const dishesData = [
       {
         year: 'Today',
         event:
-          'Every taquero claims a unique secret: some use goat, others beef, but pork remains king.',
+          'Every taquero claims a unique secret: some use goat, others beef, but pork remains king. The trompo is a defining symbol of Mexican street food worldwide.',
       },
     ],
   },
   {
     id: '3',
-    slug: 'elote',
-    name: 'Elote',
-    translation: 'Mexican Street Corn',
-    regionOfOrigin: 'CDMX, Mexico',
-    heroImage: 'https://images.unsplash.com/photo-1567683375124-ed12f3c9ebb0?w=1200',
+    slug: 'tlayuda-oaxena',
+    name: 'Tlayuda',
+    translation: 'The Oaxacan Pizza',
+    regionOfOrigin: 'Oaxaca, Mexico',
+    heroImage: 'https://images.unsplash.com/photo-1564769625905-50e93615e769?w=1200',
+    youtubeEmbedId: 'HlJ_XfS8QaA',
     anatomy: [
       {
-        name: 'Mazorca',
+        name: 'Masa Dura',
         type: 'Base',
         description:
-          'Young corn on the cob, grilled until the kernels are tender and slightly charred. The smoking develops a nutty, toasty flavor that contrasts with the creamy toppings.',
+          'A large, crispy corn tortilla baked on a clay comal until it holds its shape like a plate. The masa is prepared with花生 and rendered pork fat, giving it a brittle, almost cracker-like texture.',
       },
       {
-        name: 'Mayonesa',
+        name: 'Asiento',
         type: 'Sauce',
         description:
-          'A thin layer of Mexican crema or mayonnaise coats the cob, providing richness and helping the other toppings adhere.',
+          'Rendered pork fat clarified slowly over low heat until it becomes liquid gold. This is spread across the tlayuda like butter, providing richness and connecting all toppings.',
       },
       {
-        name: 'Queso Cotija',
-        type: 'Topping',
+        name: 'Chapulines',
+        type: 'Protein',
         description:
-          'Crumpled aged cheese with a sharp, salty flavor. It melts slightly onto the warm corn, creating creamy, savory pockets.',
+          'Grasshoppers toasted with garlic, lime, and dried chili peppers. They provide a salty, umami crunch that is inseparable from Oaxacan identity. Each bite crackles.',
       },
       {
-        name: 'Chile Powder',
+        name: 'Quesillo',
         type: 'Topping',
         description:
-          'A blend of ground chiles, salt, and sometimes cumin. It delivers the signature spicy-salt kick that defines elote.',
+          'Oaxacan string cheese, pulled into thin ribbons and draped over the tlayuda. It melts slightly from the warmth of the asiento, creating stretchy, salty pockets.',
       },
       {
-        name: 'Limón',
-        type: 'Topping',
+        name: 'Frijoles Negros',
+        type: 'Base',
         description:
-          'A squeeze of fresh lime adds bright acidity that balances the richness of the cheese and mayo.',
+          'Black beans refried with epazote and pork fat, spread in a thin layer beneath the cheese. Their earthy depth anchors the bright toppings.',
       },
     ],
     history: [
       {
-        year: 'Pre-Columbian',
-        event: 'Corn is domesticated in Mesoamerica and becomes the foundation of the diet.',
+        year: 'Pre-Hispanic',
+        event:
+          'The indigenous Zapotec and Mixtec peoples prepare similar flatbreads with local insects and beans as a staple of the Oaxacan diet.',
+      },
+      {
+        year: 'Colonial Era',
+        event:
+          'Spanish colonizers introduce pork and cheese, transforming the indigenous flatbread into the tlayuda we know today.',
       },
       {
         year: '1800s',
         event:
-          'Street vendors begin selling grilled corn with simple toppings like salt and lime.',
-      },
-      {
-        year: '1940s',
-        event:
-          'Mayonnaise and cheese are introduced, transforming elote into the rich treat we know today.',
+          'Chapulines become a deliberate topping rather than incidental protein, as Oaxacan cooks embrace the insects nutritional and cultural significance.',
       },
       {
         year: 'Today',
         event:
-          'Elote has spread globally, with variations like esquites (corn in a cup) gaining popularity.',
+          'The tlayuda is sold at every mercado and street corner in Oaxaca, from griddle-side vendors to high-end restaurants that reinterpret it with foie gras and truffle oil.',
       },
     ],
   },
