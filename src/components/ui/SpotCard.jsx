@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import OptimizedImage from './OptimizedImage'
 
 function SpotCard({ spot }) {
   return (
@@ -7,11 +8,10 @@ function SpotCard({ spot }) {
       className="group block overflow-hidden"
     >
       <div className="relative aspect-video overflow-hidden bg-zinc-100 dark:bg-zinc-800">
-        <img
+        <OptimizedImage
           src={spot.heroImage}
           alt={spot.name}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-          loading="lazy"
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
         <div className="absolute top-4 left-4">
           <span className="px-2 py-1 bg-black/70 text-white text-xs uppercase tracking-widest">

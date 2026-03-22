@@ -66,3 +66,59 @@ html {
 .dark ::-webkit-scrollbar-thumb:hover {
   background: #52525b;
 }
+
+/* Animated Link Underlines */
+.link-underline {
+  position: relative;
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #f59e0b;
+  transition: width 0.3s ease-out;
+}
+
+.link-underline:hover::after {
+  width: 100%;
+}
+
+/* Custom Cursor */
+.custom-cursor {
+  cursor: none;
+}
+
+.custom-cursor-dot {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  background-color: #18181b;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease-out;
+}
+
+.custom-cursor-ring {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(24, 24, 24, 0.3);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, border-color 0.2s;
+}
+
+.custom-cursor.hovering .custom-cursor-ring {
+  width: 60px;
+  height: 60px;
+  border-color: rgba(217, 56, 30, 0.5);
+}

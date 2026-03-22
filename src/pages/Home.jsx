@@ -3,7 +3,26 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
 import PageTransition from '../components/shared/PageTransition'
+import ParallaxImage from '../components/shared/ParallaxImage'
+import OptimizedImage from '../components/ui/OptimizedImage'
 import { fetchData } from '../utils/api'
+
+const titleVariants = {
+  hidden: { opacity: 0, y: 50 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] },
+  },
+}
+
+const staggerContainer = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { staggerChildren: 0.15, delayChildren: 0.3 },
+  },
+}
 
 function Home() {
   const [featuredSpot, setFeaturedSpot] = useState(null)
@@ -20,22 +39,35 @@ function Home() {
     <PageTransition>
       {/* Cinematic Hero */}
       <section className="relative h-screen w-full overflow-hidden">
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage:
-              'url(https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1920)',
-          }}
-        >
+        {/* Parallax Background */}
+        <div className="absolute inset-0">
+          <ParallaxImage
+            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1920"
+            alt="Al pastor taco"
+            className="w-full h-[120%]"
+            speed={0.5}
+          />
           <div className="absolute inset-0 bg-black/50" />
         </div>
 
         {/* Title */}
         <div className="absolute inset-0 flex items-center justify-center">
-          <h1 className="font-serif text-7xl md:text-9xl tracking-tighter text-masa-blanca">
-            LA CALLE
-          </h1>
+          <motion.h1
+            className="font-serif text-7xl md:text-9xl tracking-tighter text-masa-blanca"
+            variants={staggerContainer}
+            initial="hidden"
+            animate="visible"
+          >
+            {['LA', 'CALLE'].map((word, i) => (
+              <motion.span
+                key={i}
+                variants={titleVariants}
+                className="inline-block mr-4 md:mr-8"
+              >
+                {word}
+              </motion.span>
+            ))}
+          </motion.h1>
         </div>
 
         {/* Scroll Cue */}
@@ -52,9 +84,16 @@ function Home() {
 
       {/* Bento Grid */}
       <section className="max-w-7xl mx-auto px-4 py-16">
-        <h2 className="font-street text-3xl uppercase tracking-wide mb-8 text-center">
+        <motion.h2
+          className="font-street text-3xl uppercase tracking-wide mb-8 text-center"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
           Featured This Week
-        </h2>
+        </motion.h2>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Featured Spot */}
           {featuredSpot && (
@@ -62,10 +101,10 @@ function Home() {
               to={`/guide`}
               className="group relative aspect-square overflow-hidden bg-zinc-100 dark:bg-zinc-800"
             >
-              <img
+              <OptimizedImage
                 src={featuredSpot.heroImage}
                 alt={featuredSpot.name}
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                className="absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6">
@@ -82,10 +121,10 @@ function Home() {
               to={`/anatomy`}
               className="group relative aspect-square overflow-hidden bg-zinc-100 dark:bg-zinc-800"
             >
-              <img
+              <OptimizedImage
                 src={featuredDish.heroImage}
                 alt={featuredDish.name}
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                className="absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6">
@@ -102,10 +141,10 @@ function Home() {
               to={`/chronicles`}
               className="group relative aspect-square overflow-hidden bg-zinc-100 dark:bg-zinc-800 md:col-span-1"
             >
-              <img
+              <OptimizedImage
                 src={featuredChronicle.coverImage}
                 alt={featuredChronicle.title}
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                className="absolute inset-0 w-full h-full transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6">
