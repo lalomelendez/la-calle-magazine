@@ -1,5 +1,11 @@
+import PageTransition from '../components/shared/PageTransition'
+
 function Guide() {
-  return <h1>Guide</h1>;
+  return (
+    <PageTransition>
+      <h1 className="text-4xl font-serif">Guide</h1>
+    </PageTransition>
+  )
 }
 
-export default Guide;
+export default Guide

@@ -1,5 +1,11 @@
+import PageTransition from '../components/shared/PageTransition'
+
 function Chronicles() {
-  return <h1>Chronicles</h1>;
+  return (
+    <PageTransition>
+      <h1 className="text-4xl font-serif">Chronicles</h1>
+    </PageTransition>
+  )
 }
 
-export default Chronicles;
+export default Chronicles

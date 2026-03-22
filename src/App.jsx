@@ -1,17 +1,25 @@
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom'
+import { AnimatePresence } from 'framer-motion'
+import Layout from './components/layout/Layout'
 import Home from './pages/Home'
 import Guide from './pages/Guide'
 import Anatomy from './pages/Anatomy'
 import Chronicles from './pages/Chronicles'
 
 function App() {
+  const location = useLocation()
+
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/guide" element={<Guide />} />
-      <Route path="/anatomy" element={<Anatomy />} />
-      <Route path="/chronicles" element={<Chronicles />} />
-    </Routes>
+    <AnimatePresence mode="wait">
+      <Routes location={location} key={location.pathname}>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="guide" element={<Guide />} />
+          <Route path="anatomy" element={<Anatomy />} />
+          <Route path="chronicles" element={<Chronicles />} />
+        </Route>
+      </Routes>
+    </AnimatePresence>
   )
 }
 
